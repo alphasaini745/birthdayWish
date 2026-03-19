@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="birthday-body">
+  <div class="floating-layer" id="floating-layer" aria-hidden="true"></div>
+
+  <button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">
+    Music: Off
+  </button>
+
+  <main class="birthday-page">
+    <section class="hero-section panel">
+      <p class="eyebrow">Certified cute birthday website</p>
+      <h1>Happy Birthday Nandini 🎉</h1>
+      <p class="hero-text">Hope your day is as amazing as your vibe. You once told me that you like such techy things like this. And afterall what can be expected from a software engineer 😜. Here is a small present for you from my side. Hope you will like it.✨</p>
+      <a class="secondary-btn" href="#question-section">Okay let's proceed to the serious matters</a>
+    </section>
+
+    <section class="photo-section panel">
+      <div class="section-heading">
+        <p class="eyebrow">Memory Lane</p>
+        <h2>Mini Photo Dump</h2>
+      </div>
+      <div class="photo-grid">
+        <article class="photo-card">
+          <img src="images/photo-1.jpg" alt="Placeholder birthday memory 1">
+          <span class="caption">Serving main character energy.</span>
+        </article>
+        <article class="photo-card">
+          <img src="images/photo-2.jpg" alt="Placeholder birthday memory 2">
+          <span class="caption">Proof that the camera loves you.</span>
+        </article>
+        <article class="photo-card">
+          <img src="images/photo-4.jpg" alt="Placeholder birthday memory 3">
+          <span class="caption">Aesthetic level: illegal.</span>
+        </article>
+        <article class="photo-card">
+          <img src="images/photo-3.jpg" alt="Placeholder birthday memory 4">
+          <span class="caption">Too cool for regular birthdays.</span>
+        </article>
+        
+      </div>
+    </section>
+
+    <section id="question-section" class="question-section panel">
+      <div class="section-heading">
+        <p class="eyebrow">Critical Decision</p>
+        <h2>Important Question 🚨</h2>
+      </div>
+      <p class="question-text">Party milegi kya? 🥺</p>
+      <div class="question-buttons" id="question-area">
+        <button id="yes-btn" class="primary-btn" type="button">YES 😎</button>
+        <button id="no-btn" class="ghost-btn" type="button">NO 😶</button>
+      </div>
+      <p id="no-message" class="no-message" aria-live="polite"></p>
+    </section>
+
+    <section class="ending-section panel">
+      <p>Have an amazing birthday 😊</p>
+      <p>This is your digital gift 🎁</p>
+      <a class="secondary-btn" href="index.html">Back to Home 🏠</a>
+    </section>
+  </main>
+
+  <div id="popup" class="popup hidden" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <div class="popup-card">
+      <h3 id="popup-title">Knew it 😌</h3>
+      <p>Yeehhh! abb hogi party🥳🍕</p>
+      <button id="close-popup" class="primary-btn" type="button">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
